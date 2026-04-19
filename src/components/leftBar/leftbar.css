@@ -1,0 +1,51 @@
+.leftBar {
+  flex: 1.5;
+  position: sticky;
+  top:73px;
+  height: calc(100vh - 73px);
+  overflow: scroll;
+  &::-webkit-scrollbar{
+    display: none;
+  }
+}
+.leftBar .container{
+    padding: 20px;
+}
+.leftBar hr{
+    margin: 20px 0px;
+    border: none;
+    height: 1px;
+    background-color: rgb(202, 202, 78);;
+}
+
+.leftBar .menu{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leftBar .user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.leftBar  img{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    object-fit: cover;
+    
+}
+
+.leftBar span{
+    font-size: 13px;
+    padding-left: 5px;
+}
+
+.leftBar .item{
+     display: flex;
+    align-items: center;
+}
+
+    

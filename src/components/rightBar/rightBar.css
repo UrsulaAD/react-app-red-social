@@ -1,0 +1,89 @@
+.rightBar{
+    flex: 3;
+  position: sticky;
+  top:73px;
+  height: calc(100vh - 73px);
+  overflow: scroll;
+    &::-webkit-scrollbar{
+    display: none;
+  }
+}
+
+.rightBar .container{
+padding: 20px;
+}
+.rightBar .item{
+    padding: 20px;
+    -webkit-box-shadow: -1px 20px 17px -4px rgba(0,0,0,0.13); 
+box-shadow: -1px 20px 17px -4px rgba(0,0,0,0.13);
+margin-bottom: 20px;;
+}
+.rightBar .title{
+    color: rgb(222, 155, 68);
+    font-weight: bold;
+    font-weight: 600;
+}
+.rightBar span{
+    color:rgb(0, 0, 0);
+     font-weight: 500;
+}
+.rightBar .user{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0px;
+    
+}
+.rightBar .userInfo{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+.userInfo p{
+    color: grey;
+}
+.rightBar img{
+      width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.rightBar .buttons{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.rightBar button{
+    border: none;
+    padding: 5px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    /* cambia la forma del puntero del mouse 
+    cuando pasa por encima de un elemento, 
+    transformándolo en la icónica "manito" 
+    con el dedo índice extendido */
+    &:first-child{
+        background-color: rgb(222, 155, 68);
+    }
+    &:last-child{
+        background-color: rgb(150, 32, 89);
+    }
+    /* &:first-child: El símbolo & se usa en preprocesadores 
+    (como Sass/SCSS) o en el nuevo CSS nativo con anidamiento.
+    Significa "este elemento". Al combinarlo con :first-child, 
+    le dices al navegador: "Si este elemento es el primer hijo 
+    de su contenedor padre, aplicale el estilo". */
+}
+
+.online{
+    position: absolute;
+    background-color: limegreen;
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    top: 0;
+    left: 27px;
+}

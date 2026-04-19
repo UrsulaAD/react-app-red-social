@@ -1,0 +1,71 @@
+.navbar{
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 10px 20px;
+height: 50px;
+border-bottom: 2px solid rgb(223, 223, 150);
+position: sticky;
+top: 0;
+background-color: white;
+/* En CSS, la combinación de position: sticky; 
+y top: 0; se utiliza para que un elemento se 
+quede "pegado" a la parte superior de la pantalla 
+(o de su contenedor) mientras el usuario hace 
+scroll */
+
+/* El valor 0 en top: 0; define el punto exacto 
+de contacto donde el elemento debe detenerse y 
+quedar pegado. */
+z-index: 999;
+}
+.navbar .left{
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.navbar .left span{
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(202, 202, 78);
+    
+}
+.navbar .search input:focus {
+    outline: none;
+}
+
+.navbar .search{
+display: flex;
+align-items: center;
+gap: 10px;
+border: 2px solid rgb(228, 228, 167);
+border-radius: 5%;
+padding: 5px;
+}
+
+.navbar .search input{
+    border: none;
+    width: 500px;
+    background-color: transparent;
+}
+
+
+.navbar .right{
+display: flex;
+align-items: center;  
+gap: 20px;
+}
+
+
+
+.navbar .right img{
+    width:  30px;
+    height:  30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+
